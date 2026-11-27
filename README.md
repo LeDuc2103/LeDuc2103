@@ -54,6 +54,7 @@
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
+| **[hr-anomaly-radar](https://github.com/LeDuc2103/hr-anomaly-radar)** | End-to-end DE + ML + GenAI platform detecting attendance fraud, phantom OT, and payroll mismatches (DuckDB Medallion + Isolation Forest + Gemini + Streamlit). | `Python` `DuckDB` `SQL` `ML` `Gemini AI` |
 | **[AI_chatbot_Tuc](https://github.com/LeDuc2103/AI_chatbot_Tuc)** | Automated AI chatbot integrated with Google Gemini API for intelligent Q&A. | `Python` `Gemini API` |
 | **[AKI_Shop](https://github.com/LeDuc2103/AKI_Shop)** | E-commerce web application with product management and shopping workflow. | `PHP` `MySQL` |
 | **[Mini-Django-Web-App-Task-Tracker_1](https://github.com/LeDuc2103/Mini-Django-Web-App-Task-Tracker_1)** | Lightweight task tracking web app supporting full CRUD operations. | `Python` `Django` |
